@@ -1,4 +1,4 @@
-# Instagram Thrift Store — Database Schema
+# Instagram Thrift Store - Database Schema
  
 A relational database design for a small Instagram-based store selling **thrifted** and **handmade** products. Supports product management, inventory, orders, payments, and shipping.
  
